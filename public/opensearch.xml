@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Unduck</ShortName>
+  <Description>add google search suggestions</Description>
+  <Url type="text/html" method="get" template="https://unduck-sam.pages.dev/?q={searchTerms}" />
+  <Url type="application/x-suggestions+json" method="get" template="https://suggestqueries.google.com/complete/search?client=firefox&amp;q={searchTerms}" />
+</OpenSearchDescription>
